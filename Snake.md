@@ -1,5 +1,6 @@
-![Snake Game](./gifs/Snake.gif)
-
+<p align=center>
+    <img src="./gifs/Snake.gif">
+</p>
 Snake is a classic game where the player controls a snake that tries to eat apples. Each apple eaten increases the length of the snake. The game ends if the snake crashes into a border wall or itself.
 
 ## Description
