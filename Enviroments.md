@@ -1,4 +1,3 @@
-# Enviroments
 List of enviroments
 
 1. [Snake](https://github.com/Seyronh/gymrl/wiki/Snake)
