@@ -79,7 +79,3 @@ The following methods are available in all environments:
 ## More Info About the Environments
 
 You can see more info about the enviroments in our [wiki](https://github.com/Seyronh/gymrl/wiki)
-
-## Contributing to GymRL
-
-If you want to contribute to GymRL, whether by adding a new environment or fixing bugs, please check out the [source code](https://github.com/Seyronh/gymrl) and submit a pull request or issue.
