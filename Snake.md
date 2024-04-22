@@ -9,7 +9,7 @@ The game starts with the snake's head and an apple in random locations. The play
 
 ## Action Space
 
-The action space is a tuple of shape (1,) in the range `{0,3}`, indicating which direction to move the snake:
+The action space is discrete and represented as a tuple of shape (1,) in the range `{0,3}`, indicating which direction to move the snake:
 
 * 0: Move up
 * 1: Move down
