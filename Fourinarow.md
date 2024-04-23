@@ -34,7 +34,10 @@ An episode ends if any of the following occurs:
 
 ## Additional Information
 
-This environment does not provide any extra information in the `step()` or `get_info()` methods.
+This environment provides info in `get_info()`:
+
+0. The match status.
+1. The current turn.
 
 ## Arguments
 
