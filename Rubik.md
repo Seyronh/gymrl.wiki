@@ -1,6 +1,6 @@
 ## Description
 
-This project involves solving a 3x3 Rubik's cube from a random starting state. The game begins with a cube that has had `N` steps applied to it, where `N` is a number passed to the constructor.
+This enviroment involves solving a 3x3 Rubik's cube from a random starting state. The game begins with a cube that has had `N` steps applied to it, where `N` is a number passed to the constructor.
 
 ## Action Space
 
@@ -19,7 +19,7 @@ The action space is discrete and represented as a tuple of shape (1,) within the
 10. B
 11. B'
 
-For more information about what these letters represent, please click here.
+For more information about what these letters represent, please [click here](https://jperm.net/3x3/moves).
 
 ## Observation Space
 
