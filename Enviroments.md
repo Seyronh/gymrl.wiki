@@ -6,3 +6,4 @@ List of enviroments
 4. [TwoThousandfortyeight](https://github.com/Seyronh/gymrl/wiki/TwoThousandfortyeight)
 5. [Frozenlake](https://github.com/Seyronh/gymrl/wiki/Frozenlake)
 6. [Rubik](https://github.com/Seyronh/gymrl/wiki/Rubik)
+7. [Pong](https://github.com/Seyronh/gymrl/wiki/Pong)
