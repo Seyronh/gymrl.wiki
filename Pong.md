@@ -13,6 +13,7 @@ The action space is discrete and represented as a tuple of shape (1,) within the
 ## Observation Space
 
 The observation space is an array with 6 values.
+
 0. The player1 Y coord
 1. The player2 Y coord
 2. The ball X coord
