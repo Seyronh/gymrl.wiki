@@ -1,5 +1,5 @@
 <p align=center>
-    <img src="./gifs/Fourinarow.gif">
+    <img src="./media/gifs/Fourinarow.gif">
 </p>
 Fourinarow is a classic game where the player controls either the yellow pieces or the red pieces. The objective is to form a line of four identical pieces.
 

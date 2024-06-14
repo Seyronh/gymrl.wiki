@@ -1,5 +1,5 @@
 <p align=center>
-    <img src="./gifs/TicTacToe.gif">
+    <img src="./media/gifs/TicTacToe.gif">
 </p>
 TicTacToe is a classic game where the player controls either the X or the O. The objective is to form a line of three identical pieces.
 
