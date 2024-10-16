@@ -24,9 +24,9 @@ The action space is discrete and represented as a tuple of shape (1,) in the ran
 
 ## Observation Space
 
-The observation is a value representing the player’s current position as current_row * nrows + current_col (where both the row and col start at 0).
+The observation is a value representing the player’s current position as current_row \* nrows + current_col (where both the row and col start at 0).
 
-For example, the goal position in the 4x4 map can be calculated as follows: 3 * 4 + 3 = 15. The number of possible observations is dependent on the size of the map.
+For example, the goal position in the 4x4 map can be calculated as follows: 3 \* 4 + 3 = 15. The number of possible observations is dependent on the size of the map.
 
 ## Starting State
 
@@ -34,9 +34,9 @@ Each episode starts with the state [0] (location [0, 0]).
 
 ## Rewards
 
-* Reach goal: +1
-* Fall in a hole: -1
-* Step in ice: 0
+- Reach goal: +1
+- Fall in a hole: -1
+- Step in ice: 0
 
 ## Episode Termination
 
@@ -60,8 +60,8 @@ The constructor takes three arguments which are:
 2. is_slippery: true or false. If true the player will move in intended direction with probability of 1/3 else will move in either perpendicular direction with equal probability of 1/3 in both directions.
 
 ```js
-const {Frozenlake} = require('gymrl')
-const match = new Frozenlake(false)
+const { Frozenlake } = require("gymrl");
+const match = new Frozenlake(undefined, "4x4", false);
 ```
 
-In the above code snippet, `false` makes the Agent be the X.
+In the above code snippet, we are creating a Frozenlake match with the premade map 4x4 with no slippery
